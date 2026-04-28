@@ -1,0 +1,17 @@
+{
+  "name": "ecoverse/sustainable-website",
+  "description": "EcoVerse – Environmental Sustainability Awareness Website (Practical 10 Mini Project)",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "mongodb/mongodb": "^1.16"
+  },
+  "autoload": {
+    "psr-4": {
+      "EcoVerse\\": "php/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true
+  }
+}

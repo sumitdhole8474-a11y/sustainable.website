@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Join – EcoVerse</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+  <style>
+    .form-group input.success-field { border-color: var(--green-bright); }
+    .form-group input.success-field:focus { box-shadow: 0 0 0 3px rgba(74,222,128,0.1); }
+    .char-count { font-size:0.75rem; color:rgba(255,255,255,0.4); text-align:right; margin-top:0.3rem; }
+    .char-count.warning { color:#f59e0b; }
+    .newsletter-strip {
+      background: linear-gradient(135deg, rgba(45,158,95,0.15), rgba(74,222,128,0.05));
+      border: 1px solid rgba(74,222,128,0.2);
+      border-radius: 1.5rem;
+      padding: 2.5rem;
+      max-width: 600px;
+      margin: 3rem auto 0;
+      text-align: center;
+    }
+    .pledge-list { list-style:none; display:flex; flex-direction:column; gap:0.6rem; margin:1.5rem 0; text-align:left; }
+    .pledge-list li { display:flex; align-items:center; gap:0.75rem; font-size:0.9rem; color:rgba(255,255,255,0.7); }
+    .pledge-check { width:20px; height:20px; background:rgba(74,222,128,0.15); border:1px solid rgba(74,222,128,0.3); border-radius:5px; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:0.75rem; }
+  </style>
+</head>
+<body>
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+<canvas id="particles-canvas"></canvas>
+<div class="progress-bar"></div>
+
+<nav>
+  <a href="index.html" class="logo">
+    <div class="logo-icon">🌿</div>
+    <span class="logo-text">EcoVerse</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="issues.html">Issues</a></li>
+    <li><a href="solutions.html">Solutions</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="pledge.html">Quiz & Pledge</a></li>
+    <li><a href="contact.html" class="nav-cta">Take Action</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section style="padding:9rem 4rem 3rem; text-align:center; position:relative; z-index:1; background:linear-gradient(180deg,rgba(26,92,53,0.2) 0%,transparent 100%);">
+  <span class="section-tag reveal">Join the Movement</span>
+  <h1 class="section-title reveal" style="font-family:'Playfair Display',serif; font-size:clamp(2.5rem,5vw,4.5rem); margin-bottom:1.5rem;">
+    Be the <span style="background:linear-gradient(135deg,#4ade80,#a3e635);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Change</span> Our Planet Needs
+  </h1>
+  <p class="section-subtitle reveal">Whether you want to volunteer, collaborate, or just say hello — we'd love to hear from you. Every voice matters in this fight.</p>
+</section>
+
+<section class="contact-page">
+  <div class="contact-grid">
+
+    <!-- LEFT COLUMN -->
+    <div>
+      <div class="contact-info reveal">
+        <h3>Get In Touch</h3>
+        <p>Have ideas, questions, or want to collaborate on an environmental project? Drop us a message. We respond within 24 hours.</p>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <div class="icon">📍</div>
+            <div class="detail-info">
+              <label>Location</label>
+              <span>Pune, Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="icon">📧</div>
+            <div class="detail-info">
+              <label>Email</label>
+              <span>hello@ecoverse.in</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="icon">📞</div>
+            <div class="detail-info">
+              <label>Phone</label>
+              <span>+91 98765 43210</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="icon">⏰</div>
+            <div class="detail-info">
+              <label>Response Time</label>
+              <span>Within 24 hours</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLEDGE SECTION -->
+      <div style="background:linear-gradient(135deg,rgba(74,222,128,0.08),rgba(163,230,53,0.04)); border:1px solid rgba(74,222,128,0.15); border-radius:1.5rem; padding:2rem; margin-top:2rem;" class="reveal">
+        <h4 style="font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--green-bright); margin-bottom:1rem;">🌱 The EcoVerse Pledge</h4>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.6); margin-bottom:0.5rem;">When you connect with us, you join a community that commits to:</p>
+        <ul class="pledge-list">
+          <li><span class="pledge-check">✓</span>Reducing single-use plastic consumption</li>
+          <li><span class="pledge-check">✓</span>Learning about one environmental issue/month</li>
+          <li><span class="pledge-check">✓</span>Sharing eco-awareness with at least 5 people</li>
+          <li><span class="pledge-check">✓</span>Supporting at least one local green initiative</li>
+          <li><span class="pledge-check">✓</span>Tracking and reducing personal carbon footprint</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div class="contact-form reveal" data-delay="200">
+      <h3 style="font-family:'Playfair Display',serif; font-size:1.5rem; margin-bottom:0.5rem; color:var(--green-bright);">Send Us a Message</h3>
+      <p style="font-size:0.85rem; color:rgba(255,255,255,0.5); margin-bottom:2rem;">All fields marked * are required</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="E.g. Priya Sharma" autocomplete="name" />
+            <div class="error-msg" id="err-name"></div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+            <div class="error-msg" id="err-email"></div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+            <div class="error-msg" id="err-phone"></div>
+          </div>
+          <div class="form-group">
+            <label for="topic">Topic *</label>
+            <select id="topic" name="topic">
+              <option value="">Select a topic...</option>
+              <option value="volunteer">Volunteer Opportunities</option>
+              <option value="collaborate">Collaboration / Partnership</option>
+              <option value="education">Educational Content</option>
+              <option value="event">Events & Campaigns</option>
+              <option value="climate">Climate Change Discussion</option>
+              <option value="feedback">Website Feedback</option>
+              <option value="other">Other</option>
+            </select>
+            <div class="error-msg" id="err-topic"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="organisation">Organisation / College (Optional)</label>
+          <input type="text" id="organisation" name="organisation" placeholder="Your college, NGO, or company" />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Message * <span style="color:rgba(255,255,255,0.3); font-weight:300;">(min. 20 characters)</span></label>
+          <textarea id="message" name="message" placeholder="Tell us about your interest, ideas, or questions..." maxlength="1000"></textarea>
+          <div class="char-count" id="char-count">0 / 1000</div>
+          <div class="error-msg" id="err-message"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="how">How did you hear about us?</label>
+          <select id="how" name="how">
+            <option value="">Select an option...</option>
+            <option value="social">Social Media</option>
+            <option value="friend">Friend / Family</option>
+            <option value="search">Internet Search</option>
+            <option value="college">College / Professor</option>
+            <option value="event">At an Event</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="privacy-check">
+          <input type="checkbox" id="privacy" name="privacy" />
+          <label for="privacy">I agree to the <a href="#" style="color:var(--green-bright);">Privacy Policy</a> and consent to being contacted by the EcoVerse team. I understand my data will be stored responsibly. *</label>
+        </div>
+        <div class="error-msg" id="err-privacy"></div>
+
+        <div class="privacy-check" style="margin-top:0.5rem;">
+          <input type="checkbox" id="newsletter" name="newsletter" />
+          <label for="newsletter">Subscribe to our monthly eco-newsletter with latest environmental news and action tips.</label>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width:100%; justify-content:center; margin-top:1.5rem; font-size:1rem; padding:1.1rem;">
+          🌿 Send Message
+        </button>
+
+        <div class="success-msg" id="form-success">
+          <div style="font-size:2rem; margin-bottom:0.5rem;">🎉</div>
+          <strong>Message sent successfully!</strong><br/>
+          <span style="font-size:0.9rem; opacity:0.8;">Thank you for reaching out. We'll get back to you within 24 hours. Together, we can make a difference!</span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- NEWSLETTER STRIP -->
+  <div class="newsletter-strip reveal">
+    <span style="font-size:2rem;">📧</span>
+    <h3 style="font-family:'Playfair Display',serif; font-size:1.4rem; margin:1rem 0 0.5rem; color:var(--green-bright);">EcoVerse Monthly Digest</h3>
+    <p style="font-size:0.9rem; color:rgba(255,255,255,0.6);">Get curated eco-news, action alerts, and sustainability tips delivered to your inbox every month. No spam, ever.</p>
+    <div style="display:flex; gap:0.75rem; margin-top:1.5rem; max-width:400px; margin-left:auto; margin-right:auto;">
+      <input type="email" id="newsletter-email" placeholder="your@email.com" style="flex:1; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:0.75rem 1rem; color:white; font-family:'DM Sans',sans-serif; font-size:0.9rem; outline:none;" />
+      <button onclick="subscribeNewsletter(event)" class="btn-primary" style="padding:0.75rem 1.2rem; white-space:nowrap;">Subscribe</button>
+    </div>
+    <div id="nl-success" style="display:none; color:var(--green-bright); font-size:0.85rem; margin-top:0.75rem;">✅ Subscribed! Welcome to the EcoVerse community.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo" style="margin-bottom:1rem; display:inline-flex;"><div class="logo-icon">🌿</div><span class="logo-text">EcoVerse</span></a>
+      <p class="footer-desc">A student initiative for environmental sustainability awareness.</p>
+      <div class="social-links"><a href="#" class="social-link">🐦</a><a href="#" class="social-link">📘</a><a href="#" class="social-link">📷</a><a href="#" class="social-link">▶️</a></div>
+    </div>
+    <div class="footer-links"><h4>Pages</h4><ul><li><a href="index.html">→ Home</a></li><li><a href="about.html">→ About</a></li><li><a href="issues.html">→ Issues</a></li><li><a href="solutions.html">→ Solutions</a></li><li><a href="gallery.html">→ Gallery</a></li><li><a href="contact.html">→ Contact</a></li>
+        <li><a href="pledge.html">→ Quiz & Pledge</a></li></ul></div>
+    <div class="footer-links"><h4>Topics</h4><ul><li><a href="issues.html">→ Climate Change</a></li><li><a href="issues.html">→ Deforestation</a></li><li><a href="issues.html">→ Ocean Pollution</a></li><li><a href="solutions.html">→ Solutions</a></li></ul></div>
+    <div class="footer-links"><h4>Contact</h4><ul><li><a href="#">→ hello@ecoverse.in</a></li><li><a href="#">→ +91 98765 43210</a></li><li><a href="#">→ Pune, Maharashtra</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 EcoVerse | Practical 10 – Mini Project</p>
+    <div class="footer-badges"><span class="footer-badge">🌱 Carbon Neutral</span><span class="footer-badge">♻️ Sustainable</span></div>
+  </div>
+</footer>
+
+<button class="back-to-top">↑</button>
+<script src="js/main.js"></script>
+<script>
+  // Character counter
+  const msgField = document.getElementById('message');
+  const charCount = document.getElementById('char-count');
+  if (msgField) {
+    msgField.addEventListener('input', () => {
+      const len = msgField.value.length;
+      charCount.textContent = `${len} / 1000`;
+      charCount.classList.toggle('warning', len > 900);
+    });
+  }
+
+  // Newsletter
+  async function subscribeNewsletter() {
+    const emailInput = document.getElementById('newsletter-email');
+    const email = emailInput.value.trim();
+    const emailReg = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailReg.test(email)) {
+      emailInput.style.borderColor = '#ef4444';
+      emailInput.placeholder = 'Enter a valid email!';
+      setTimeout(() => { emailInput.style.borderColor = ''; emailInput.placeholder = 'your@email.com'; }, 2500);
+      return;
+    }
+    const btn = event.target;
+    btn.disabled = true; btn.textContent = '⏳';
+    try {
+      const fd = new FormData();
+      fd.append('email', email);
+      const res = await fetch('php/newsletter.php', { method: 'POST', body: fd });
+      const data = await res.json();
+      if (data.success) {
+        document.getElementById('nl-success').style.display = 'block';
+        emailInput.value = '';
+      } else {
+        alert(data.message || 'Error. Please try again.');
+      }
+    } catch {
+      // Fallback for demo without PHP server
+      document.getElementById('nl-success').style.display = 'block';
+      emailInput.value = '';
+    }
+    btn.disabled = false; btn.textContent = 'Subscribe';
+  }
+</script>
+</body>
+</html>

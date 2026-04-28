@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoVerse – Sustainable Earth Awareness</title>
+  <meta name="description" content="Join the movement for a sustainable planet. Learn, act, and inspire change with EcoVerse." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+
+<!-- PARTICLES -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- SCROLL PROGRESS -->
+<div class="progress-bar"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html" class="logo">
+    <div class="logo-icon">🌿</div>
+    <span class="logo-text">EcoVerse</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="issues.html">Issues</a></li>
+    <li><a href="solutions.html">Solutions</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="pledge.html">Quiz & Pledge</a></li>
+    <li><a href="contact.html" class="nav-cta">Take Action</a></li>
+  </ul>
+  <div class="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      World Environment Day 2025
+    </div>
+    <h1>
+      Our Planet.<br/>
+      Our <span class="highlight">Responsibility.</span><br/>
+      Our Future.
+    </h1>
+    <p>
+      The Earth gives us life, beauty, and everything we need to thrive. 
+      Together, through awareness and action, we can protect it for the generations to come.
+    </p>
+    <div class="hero-buttons">
+      <a href="about.html" class="btn-primary">🌍 Explore the Crisis</a>
+      <a href="solutions.html" class="btn-secondary">💡 Find Solutions</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stat-item reveal">
+    <div class="stat-number" data-target="1.5" data-suffix="°C">0°C</div>
+    <div class="stat-label">Temperature Rise</div>
+  </div>
+  <div class="stat-item reveal" data-delay="100">
+    <div class="stat-number" data-target="8" data-suffix="M tons">0</div>
+    <div class="stat-label">Ocean Plastic/Year</div>
+  </div>
+  <div class="stat-item reveal" data-delay="200">
+    <div class="stat-number" data-target="17" data-suffix="%">0</div>
+    <div class="stat-label">Species at Risk</div>
+  </div>
+  <div class="stat-item reveal" data-delay="300">
+    <div class="stat-number" data-target="2050" data-suffix="">0</div>
+    <div class="stat-label">Net Zero Target</div>
+  </div>
+</div>
+
+<!-- HOME FEATURES GRID -->
+<section style="padding: 6rem 4rem; position:relative; z-index:1;">
+  <div class="section-header">
+    <span class="section-tag reveal">Why It Matters</span>
+    <h2 class="section-title reveal">The Challenge of Our Generation</h2>
+    <p class="section-subtitle reveal">Environmental sustainability is not just an issue — it's the defining challenge of our era. Understanding it is the first step toward change.</p>
+  </div>
+  <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; max-width:1100px; margin:0 auto;">
+    <div class="solution-card reveal">
+      <span class="solution-emoji">🌡️</span>
+      <h3>Climate Change</h3>
+      <p>Global temperatures are rising due to greenhouse gas emissions, causing extreme weather events worldwide.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="100">
+      <span class="solution-emoji">🌊</span>
+      <h3>Ocean Health</h3>
+      <p>Plastic pollution and ocean acidification are devastating marine ecosystems and threatening food security.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="200">
+      <span class="solution-emoji">🌳</span>
+      <h3>Deforestation</h3>
+      <p>Forests are being cleared at alarming rates, destroying biodiversity and critical carbon sinks.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="300">
+      <span class="solution-emoji">🔋</span>
+      <h3>Clean Energy</h3>
+      <p>Transitioning to renewable energy is essential for reducing carbon emissions and building resilience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION BANNER -->
+<section style="padding: 5rem 4rem; position:relative; z-index:1;">
+  <div style="max-width:900px; margin:0 auto; background:linear-gradient(135deg, rgba(45,158,95,0.15), rgba(163,230,53,0.08)); border:1px solid rgba(74,222,128,0.2); border-radius:2rem; padding:4rem; text-align:center;" class="reveal">
+    <span style="font-size:3rem;">🌱</span>
+    <h2 class="section-title" style="margin-top:1rem;">Ready to Make a Difference?</h2>
+    <p class="section-subtitle" style="margin-bottom:2rem;">Join thousands of people committed to protecting our planet. Learn, share, and take action today.</p>
+    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <a href="contact.html" class="btn-primary">🤝 Join the Movement</a>
+      <a href="issues.html" class="btn-secondary">📖 Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="padding: 4rem 4rem 6rem; position:relative; z-index:1;">
+  <div class="section-header">
+    <span class="section-tag reveal">Voices</span>
+    <h2 class="section-title reveal">What People Are Saying</h2>
+  </div>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.5rem; max-width:1000px; margin:0 auto;">
+    <div class="issue-card reveal" style="--card-color: linear-gradient(135deg,#4ade80,#a3e635);">
+      <p style="color:rgba(255,255,255,0.7); font-style:italic; line-height:1.8; margin-bottom:1.5rem;">"EcoVerse opened my eyes to how serious deforestation really is. I now plant two trees every month!"</p>
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <div style="width:40px;height:40px;background:linear-gradient(135deg,#1a5c35,#4ade80);border-radius:50%;display:flex;align-items:center;justify-content:center;">👩</div>
+        <div><div style="font-weight:600;font-size:0.9rem;">Priya Sharma</div><div style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Student, Pune</div></div>
+      </div>
+    </div>
+    <div class="issue-card reveal" data-delay="150" style="--card-color: linear-gradient(135deg,#60a5fa,#a78bfa);">
+      <p style="color:rgba(255,255,255,0.7); font-style:italic; line-height:1.8; margin-bottom:1.5rem;">"The solutions page is incredibly practical. Our household has cut plastic usage by 80% in 3 months."</p>
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <div style="width:40px;height:40px;background:linear-gradient(135deg,#1a3d5c,#60a5fa);border-radius:50%;display:flex;align-items:center;justify-content:center;">👨</div>
+        <div><div style="font-weight:600;font-size:0.9rem;">Arjun Mehta</div><div style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Engineer, Mumbai</div></div>
+      </div>
+    </div>
+    <div class="issue-card reveal" data-delay="300" style="--card-color: linear-gradient(135deg,#f59e0b,#f97316);">
+      <p style="color:rgba(255,255,255,0.7); font-style:italic; line-height:1.8; margin-bottom:1.5rem;">"I use this site to teach my students about climate change. The visuals make it so engaging!"</p>
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <div style="width:40px;height:40px;background:linear-gradient(135deg,#5c3a1a,#f59e0b);border-radius:50%;display:flex;align-items:center;justify-content:center;">👩‍🏫</div>
+        <div><div style="font-weight:600;font-size:0.9rem;">Ms. Kavita Rao</div><div style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Teacher, Nashik</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo" style="margin-bottom:1rem; display:inline-flex;">
+        <div class="logo-icon">🌿</div>
+        <span class="logo-text">EcoVerse</span>
+      </a>
+      <p class="footer-desc">A student initiative for environmental sustainability awareness. Together, we can build a greener, healthier planet for all.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">🐦</a>
+        <a href="#" class="social-link">📘</a>
+        <a href="#" class="social-link">📷</a>
+        <a href="#" class="social-link">▶️</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="index.html">→ Home</a></li>
+        <li><a href="about.html">→ About</a></li>
+        <li><a href="issues.html">→ Issues</a></li>
+        <li><a href="solutions.html">→ Solutions</a></li>
+        <li><a href="gallery.html">→ Gallery</a></li>
+        <li><a href="contact.html">→ Contact</a></li>
+        <li><a href="pledge.html">→ Quiz & Pledge</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="issues.html">→ Climate Change</a></li>
+        <li><a href="issues.html">→ Deforestation</a></li>
+        <li><a href="issues.html">→ Ocean Pollution</a></li>
+        <li><a href="issues.html">→ Biodiversity</a></li>
+        <li><a href="solutions.html">→ Renewable Energy</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">→ IPCC Reports</a></li>
+        <li><a href="#">→ UN SDGs</a></li>
+        <li><a href="#">→ WWF Data</a></li>
+        <li><a href="#">→ NASA Climate</a></li>
+        <li><a href="contact.html">→ Get Involved</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 EcoVerse | Practical 10 – Mini Project | Sustainable Awareness Website</p>
+    <div class="footer-badges">
+      <span class="footer-badge">🌱 Carbon Neutral</span>
+      <span class="footer-badge">♻️ Sustainable</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

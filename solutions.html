@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solutions – EcoVerse</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+<canvas id="particles-canvas"></canvas>
+<div class="progress-bar"></div>
+
+<nav>
+  <a href="index.html" class="logo">
+    <div class="logo-icon">🌿</div>
+    <span class="logo-text">EcoVerse</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="issues.html">Issues</a></li>
+    <li><a href="solutions.html">Solutions</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="pledge.html">Quiz & Pledge</a></li>
+    <li><a href="contact.html" class="nav-cta">Take Action</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section style="padding:9rem 4rem 3rem; text-align:center; position:relative; z-index:1; background:linear-gradient(180deg,rgba(26,92,53,0.2) 0%,transparent 100%);">
+  <span class="section-tag reveal">Hope Ahead</span>
+  <h1 class="section-title reveal" style="font-family:'Playfair Display',serif; font-size:clamp(2.5rem,5vw,4.5rem); margin-bottom:1.5rem;">
+    Powerful <span style="background:linear-gradient(135deg,#4ade80,#a3e635);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Solutions</span> for a Better Planet
+  </h1>
+  <p class="section-subtitle reveal">Every problem has a solution. Here's how science, policy, and everyday choices are turning the tide on the environmental crisis.</p>
+</section>
+
+<section class="solutions-page">
+  <!-- MAIN SOLUTIONS GRID -->
+  <div class="solutions-grid">
+    <div class="solution-card reveal">
+      <span class="solution-emoji">☀️</span>
+      <h3>Solar Energy</h3>
+      <p>Solar power is now the cheapest electricity source in history. Installing solar panels can eliminate 80% of household carbon emissions.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="50">
+      <span class="solution-emoji">💨</span>
+      <h3>Wind Power</h3>
+      <p>Wind energy already powers millions of homes. Offshore wind farms can generate electricity without any land use conflicts or emissions.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="100">
+      <span class="solution-emoji">🌱</span>
+      <h3>Reforestation</h3>
+      <p>Planting 1 trillion trees could absorb a massive amount of CO₂. Community tree-planting is one of the most impactful local actions.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="150">
+      <span class="solution-emoji">🔄</span>
+      <h3>Circular Economy</h3>
+      <p>Designing products for reuse, repair, and recycling eliminates waste and dramatically reduces the resources needed for production.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="200">
+      <span class="solution-emoji">🚗</span>
+      <h3>Electric Vehicles</h3>
+      <p>EVs produce zero tailpipe emissions. Combined with renewable charging, they can reduce transport emissions by up to 70%.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="250">
+      <span class="solution-emoji">🌾</span>
+      <h3>Sustainable Agriculture</h3>
+      <p>Regenerative farming practices rebuild soil health, sequester carbon, reduce water use, and eliminate harmful chemical runoff.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="300">
+      <span class="solution-emoji">🏙️</span>
+      <h3>Green Cities</h3>
+      <p>Urban green spaces, green roofs, and energy-efficient buildings can transform cities into carbon sinks and climate resilient hubs.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="350">
+      <span class="solution-emoji">🐟</span>
+      <h3>Marine Protected Areas</h3>
+      <p>Protecting 30% of our oceans allows ecosystems to recover, fish populations to rebound, and coastal communities to thrive.</p>
+    </div>
+    <div class="solution-card reveal" data-delay="400">
+      <span class="solution-emoji">💡</span>
+      <h3>Energy Efficiency</h3>
+      <p>LED lighting, smart appliances, and better insulation can cut energy use in buildings by 30-50% with no lifestyle sacrifice.</p>
+    </div>
+  </div>
+
+  <!-- DAILY TIPS -->
+  <div class="tips-section reveal">
+    <h3>🌿 30 Things You Can Do Today</h3>
+    <ul class="tips-list">
+      <li><span class="tip-icon">🛍️</span>Carry a reusable bag everywhere</li>
+      <li><span class="tip-icon">🚿</span>Take shorter showers (save 10L/min)</li>
+      <li><span class="tip-icon">🥩</span>Try one meat-free day per week</li>
+      <li><span class="tip-icon">💡</span>Switch all bulbs to LED immediately</li>
+      <li><span class="tip-icon">🚲</span>Walk or cycle for short trips</li>
+      <li><span class="tip-icon">🌳</span>Plant a tree or indoor plants</li>
+      <li><span class="tip-icon">♻️</span>Sort your waste for recycling</li>
+      <li><span class="tip-icon">🔌</span>Unplug devices when not in use</li>
+      <li><span class="tip-icon">🛒</span>Buy local, seasonal produce</li>
+      <li><span class="tip-icon">📱</span>Share eco-content on social media</li>
+      <li><span class="tip-icon">💧</span>Fix all leaky taps in your home</li>
+      <li><span class="tip-icon">📚</span>Educate one person about climate</li>
+    </ul>
+  </div>
+
+  <!-- IMPACT CALCULATOR PREVIEW -->
+  <div style="max-width:800px; margin:3rem auto 0; background:linear-gradient(135deg,rgba(245,158,11,0.1),rgba(163,230,53,0.05)); border:1px solid rgba(245,158,11,0.2); border-radius:2rem; padding:3rem; text-align:center;" class="reveal">
+    <span style="font-size:2.5rem;">🧮</span>
+    <h3 style="font-family:'Playfair Display',serif; font-size:1.8rem; margin:1rem 0; color:var(--gold);">Calculate Your Carbon Footprint</h3>
+    <p style="color:rgba(255,255,255,0.6); max-width:500px; margin:0 auto 2rem; line-height:1.7;">Understanding your personal impact is the first step. The average Indian emits ~1.9 tonnes of CO₂/year. The world average is ~4.7 tonnes.</p>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-bottom:2rem;">
+      <div style="background:rgba(255,255,255,0.05); border-radius:1rem; padding:1.5rem;">
+        <div style="font-size:2rem; font-weight:900; font-family:'Playfair Display',serif; color:#4ade80;">🚗</div>
+        <div style="font-size:1.4rem; font-weight:700; color:#4ade80; margin:0.5rem 0;">Transport</div>
+        <div style="font-size:0.8rem; color:rgba(255,255,255,0.5);">~30% of emissions</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05); border-radius:1rem; padding:1.5rem;">
+        <div style="font-size:2rem;">🏠</div>
+        <div style="font-size:1.4rem; font-weight:700; color:#a3e635; margin:0.5rem 0;">Home</div>
+        <div style="font-size:0.8rem; color:rgba(255,255,255,0.5);">~25% of emissions</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.05); border-radius:1rem; padding:1.5rem;">
+        <div style="font-size:2rem;">🍔</div>
+        <div style="font-size:1.4rem; font-weight:700; color:#f59e0b; margin:0.5rem 0;">Food</div>
+        <div style="font-size:0.8rem; color:rgba(255,255,255,0.5);">~20% of emissions</div>
+      </div>
+    </div>
+    <a href="contact.html" class="btn-primary">Pledge to Reduce Your Footprint 🌍</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo" style="margin-bottom:1rem; display:inline-flex;"><div class="logo-icon">🌿</div><span class="logo-text">EcoVerse</span></a>
+      <p class="footer-desc">A student initiative for environmental sustainability awareness.</p>
+      <div class="social-links"><a href="#" class="social-link">🐦</a><a href="#" class="social-link">📘</a><a href="#" class="social-link">📷</a><a href="#" class="social-link">▶️</a></div>
+    </div>
+    <div class="footer-links"><h4>Pages</h4><ul><li><a href="index.html">→ Home</a></li><li><a href="about.html">→ About</a></li><li><a href="issues.html">→ Issues</a></li><li><a href="solutions.html">→ Solutions</a></li><li><a href="gallery.html">→ Gallery</a></li><li><a href="contact.html">→ Contact</a></li>
+        <li><a href="pledge.html">→ Quiz & Pledge</a></li></ul></div>
+    <div class="footer-links"><h4>Solutions</h4><ul><li><a href="#">→ Solar Energy</a></li><li><a href="#">→ Reforestation</a></li><li><a href="#">→ Circular Economy</a></li><li><a href="#">→ Green Cities</a></li></ul></div>
+    <div class="footer-links"><h4>Resources</h4><ul><li><a href="#">→ IPCC Reports</a></li><li><a href="#">→ UN SDGs</a></li><li><a href="contact.html">→ Get Involved</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 EcoVerse | Practical 10 – Mini Project</p>
+    <div class="footer-badges"><span class="footer-badge">🌱 Carbon Neutral</span><span class="footer-badge">♻️ Sustainable</span></div>
+  </div>
+</footer>
+<button class="back-to-top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

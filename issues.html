@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Environmental Issues – EcoVerse</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+<canvas id="particles-canvas"></canvas>
+<div class="progress-bar"></div>
+
+<nav>
+  <a href="index.html" class="logo">
+    <div class="logo-icon">🌿</div>
+    <span class="logo-text">EcoVerse</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="issues.html">Issues</a></li>
+    <li><a href="solutions.html">Solutions</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="pledge.html">Quiz & Pledge</a></li>
+    <li><a href="contact.html" class="nav-cta">Take Action</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section style="padding:9rem 4rem 3rem; text-align:center; position:relative; z-index:1; background:linear-gradient(180deg,rgba(26,92,53,0.2) 0%,transparent 100%);">
+  <span class="section-tag reveal">The Crisis</span>
+  <h1 class="section-title reveal" style="font-family:'Playfair Display',serif; font-size:clamp(2.5rem,5vw,4.5rem); margin-bottom:1.5rem;">
+    Environmental <span style="background:linear-gradient(135deg,#ef4444,#f97316);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Issues</span> We Face
+  </h1>
+  <p class="section-subtitle reveal">Understanding the scale and urgency of our planet's challenges is the critical first step toward healing it.</p>
+</section>
+
+<section class="issues-page">
+  <div class="issues-grid">
+
+    <div class="issue-card reveal" style="--card-color:linear-gradient(135deg,#ef4444,#f97316);">
+      <span class="issue-icon">🌡️</span>
+      <h3 class="issue-title">Climate Change</h3>
+      <p class="issue-desc">The Earth's average temperature has risen by 1.1°C since pre-industrial times. This warming causes extreme weather events, melting glaciers, rising sea levels, and disrupted ecosystems that threaten billions of lives.</p>
+      <div class="issue-severity">
+        <span style="color:#ef4444;">CRITICAL</span>
+        <div class="severity-bar"><div class="severity-fill" style="--fill:95%;background:linear-gradient(90deg,#ef4444,#f97316);"></div></div>
+        <span style="color:rgba(255,255,255,0.5);">95%</span>
+      </div>
+    </div>
+
+    <div class="issue-card reveal" data-delay="100" style="--card-color:linear-gradient(135deg,#3b82f6,#06b6d4);">
+      <span class="issue-icon">🌊</span>
+      <h3 class="issue-title">Ocean Pollution</h3>
+      <p class="issue-desc">Over 8 million tonnes of plastic enter our oceans every year. Marine animals mistake plastic for food, leading to mass die-offs. Microplastics now contaminate drinking water and enter the human food chain.</p>
+      <div class="issue-severity">
+        <span style="color:#3b82f6;">SEVERE</span>
+        <div class="severity-bar"><div class="severity-fill" style="--fill:87%;background:linear-gradient(90deg,#3b82f6,#06b6d4);"></div></div>
+        <span style="color:rgba(255,255,255,0.5);">87%</span>
+      </div>
+    </div>
+
+    <div class="issue-card reveal" data-delay="200" style="--card-color:linear-gradient(135deg,#22c55e,#84cc16);">
+      <span class="issue-icon">🌳</span>
+      <h3 class="issue-title">Deforestation</h3>
+      <p class="issue-desc">The world loses approximately 4.7 million hectares of forest every year. Deforestation destroys habitats, releases stored carbon, reduces biodiversity, and disrupts the water cycle on a global scale.</p>
+      <div class="issue-severity">
+        <span style="color:#22c55e;">HIGH</span>
+        <div class="severity-bar"><div class="severity-fill" style="--fill:82%;background:linear-gradient(90deg,#22c55e,#84cc16);"></div></div>
+        <span style="color:rgba(255,255,255,0.5);">82%</span>
+      </div>
+    </div>
+
+    <div class="issue-card reveal" data-delay="300" style="--card-color:linear-gradient(135deg,#a855f7,#ec4899);">
+      <span class="issue-icon">🦋</span>
+      <h3 class="issue-title">Biodiversity Loss</h3>
+      <p class="issue-desc">Scientists warn we are in the sixth mass extinction. Over 1 million species are threatened with extinction today, primarily due to habitat destruction, poaching, invasive species, and climate disruption.</p>
+      <div class="issue-severity">
+        <span style="color:#a855f7;">CRITICAL</span>
+        <div class="severity-bar"><div class="severity-fill" style="--fill:90%;background:linear-gradient(90deg,#a855f7,#ec4899);"></div></div>
+        <span style="color:rgba(255,255,255,0.5);">90%</span>
+      </div>
+    </div>
+
+    <div class="issue-card reveal" data-delay="100" style="--card-color:linear-gradient(135deg,#f59e0b,#fbbf24);">
+      <span class="issue-icon">💨</span>
+      <h3 class="issue-title">Air Pollution</h3>
+      <p class="issue-desc">7 million premature deaths occur annually due to air pollution. Vehicle emissions, industrial fumes, and burning fossil fuels release toxic particles that damage lungs, hearts, and contribute directly to climate change.</p>
+      <div class="issue-severity">
+        <span style="color:#f59e0b;">SEVERE</span>
+        <div class="severity-bar"><div class="severity-fill" style="--fill:78%;background:linear-gradient(90deg,#f59e0b,#fbbf24);"></div></div>
+        <span style="color:rgba(255,255,255,0.5);">78%</span>
+      </div>
+    </div>
+
+    <div class="issue-card reveal" data-delay="200" style="--card-color:linear-gradient(135deg,#06b6d4,#22d3ee);">
+      <span class="issue-icon">💧</span>
+      <h3 class="issue-title">Water Crisis</h3>
+      <p class="issue-desc">2 billion people lack access to safe drinking water. Over-extraction of groundwater, pollution of rivers, and climate-driven droughts are depleting water supplies that billions depend on for survival and agriculture.</p>
+      <div class="issue-severity">
+        <span style="color:#06b6d4;">HIGH</span>
+        <div class="severity-bar"><div class="severity-fill" style="--fill:73%;background:linear-gradient(90deg,#06b6d4,#22d3ee);"></div></div>
+        <span style="color:rgba(255,255,255,0.5);">73%</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- DATA INSIGHTS -->
+  <div style="max-width:1000px; margin:4rem auto 0; background:rgba(255,255,255,0.03); border:1px solid rgba(74,222,128,0.15); border-radius:2rem; padding:3rem;" class="reveal">
+    <h3 style="font-family:'Playfair Display',serif; font-size:1.8rem; margin-bottom:2rem; color:var(--green-bright); text-align:center;">⚡ Key Facts You Should Know</h3>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.5rem;">
+      <div style="background:rgba(239,68,68,0.08); border:1px solid rgba(239,68,68,0.15); border-radius:1rem; padding:1.5rem; text-align:center;">
+        <div style="font-size:2.2rem; font-family:'Playfair Display',serif; font-weight:900; color:#ef4444;">1.5°C</div>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.6); margin-top:0.5rem;">Paris Agreement limit before catastrophic effects</p>
+      </div>
+      <div style="background:rgba(59,130,246,0.08); border:1px solid rgba(59,130,246,0.15); border-radius:1rem; padding:1.5rem; text-align:center;">
+        <div style="font-size:2.2rem; font-family:'Playfair Display',serif; font-weight:900; color:#3b82f6;">420ppm</div>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.6); margin-top:0.5rem;">Current atmospheric CO₂ — highest in 3 million years</p>
+      </div>
+      <div style="background:rgba(34,197,94,0.08); border:1px solid rgba(34,197,94,0.15); border-radius:1rem; padding:1.5rem; text-align:center;">
+        <div style="font-size:2.2rem; font-family:'Playfair Display',serif; font-weight:900; color:#22c55e;">27%</div>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.6); margin-top:0.5rem;">Of land area covered by forests — down from 31%</p>
+      </div>
+      <div style="background:rgba(245,158,11,0.08); border:1px solid rgba(245,158,11,0.15); border-radius:1rem; padding:1.5rem; text-align:center;">
+        <div style="font-size:2.2rem; font-family:'Playfair Display',serif; font-weight:900; color:#f59e0b;">3.3B</div>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.6); margin-top:0.5rem;">People highly vulnerable to climate impacts</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:3rem 4rem 6rem; text-align:center; position:relative; z-index:1;">
+  <p class="reveal" style="font-size:1.1rem; color:rgba(255,255,255,0.6); max-width:600px; margin:0 auto 2rem;">Don't feel hopeless — these are solvable problems. Explore our solutions and take action today.</p>
+  <a href="solutions.html" class="btn-primary reveal">🌱 Discover Solutions →</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo" style="margin-bottom:1rem; display:inline-flex;"><div class="logo-icon">🌿</div><span class="logo-text">EcoVerse</span></a>
+      <p class="footer-desc">A student initiative for environmental sustainability awareness.</p>
+      <div class="social-links"><a href="#" class="social-link">🐦</a><a href="#" class="social-link">📘</a><a href="#" class="social-link">📷</a><a href="#" class="social-link">▶️</a></div>
+    </div>
+    <div class="footer-links"><h4>Pages</h4><ul><li><a href="index.html">→ Home</a></li><li><a href="about.html">→ About</a></li><li><a href="issues.html">→ Issues</a></li><li><a href="solutions.html">→ Solutions</a></li><li><a href="gallery.html">→ Gallery</a></li><li><a href="contact.html">→ Contact</a></li>
+        <li><a href="pledge.html">→ Quiz & Pledge</a></li></ul></div>
+    <div class="footer-links"><h4>Issues</h4><ul><li><a href="#">→ Climate Change</a></li><li><a href="#">→ Deforestation</a></li><li><a href="#">→ Ocean Pollution</a></li><li><a href="#">→ Biodiversity</a></li><li><a href="#">→ Water Crisis</a></li></ul></div>
+    <div class="footer-links"><h4>Resources</h4><ul><li><a href="#">→ IPCC Reports</a></li><li><a href="#">→ UN SDGs</a></li><li><a href="#">→ WWF Data</a></li><li><a href="contact.html">→ Get Involved</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 EcoVerse | Practical 10 – Mini Project</p>
+    <div class="footer-badges"><span class="footer-badge">🌱 Carbon Neutral</span><span class="footer-badge">♻️ Sustainable</span></div>
+  </div>
+</footer>
+<button class="back-to-top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
